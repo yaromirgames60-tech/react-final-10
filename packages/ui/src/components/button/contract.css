@@ -1,0 +1,121 @@
+/* ============================================================================
+ * Conduit button contract styles (plain global CSS, imported by button/index.tsx)
+ * Provides: btn, btn-sm|md|lg, btn-primary, btn-secondary, btn-danger,
+ *           btn-outline-primary, btn-outline-secondary, btn-outline-danger,
+ *           pull-xs-right
+ * ============================================================================ */
+
+.btn {
+  display: inline-block;
+  font-weight: normal;
+  line-height: 1.25;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid transparent;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 0.25rem;
+  transition:
+    color 0.15s ease,
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.btn:focus,
+.btn:hover {
+  text-decoration: none;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+/* Sizes */
+.btn-lg {
+  padding: 0.75rem 1.5rem;
+  font-size: 1.25rem;
+  border-radius: 0.3rem;
+}
+
+.btn-sm {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.875rem;
+  border-radius: 0.2rem;
+}
+
+/* Filled variants */
+.btn-primary {
+  color: #fff;
+  background-color: var(--brand, #5cb85c);
+  border-color: var(--brand, #5cb85c);
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-hover, #449d44);
+  border-color: var(--brand-hover, #449d44);
+}
+
+.btn-secondary {
+  color: #fff;
+  background-color: #a4a4a4;
+  border-color: #a4a4a4;
+}
+
+.btn-secondary:hover {
+  background-color: #939393;
+  border-color: #939393;
+}
+
+.btn-danger {
+  color: #fff;
+  background-color: #b85c5c;
+  border-color: #b85c5c;
+}
+
+.btn-danger:hover {
+  background-color: #a04545;
+  border-color: #a04545;
+}
+
+/* Outline variants */
+.btn-outline-primary {
+  color: var(--brand, #5cb85c);
+  background-color: transparent;
+  border-color: var(--brand, #5cb85c);
+}
+
+.btn-outline-primary:hover {
+  color: #fff;
+  background-color: var(--brand, #5cb85c);
+}
+
+.btn-outline-secondary {
+  color: #a4a4a4;
+  background-color: transparent;
+  border-color: #a4a4a4;
+}
+
+.btn-outline-secondary:hover {
+  color: #fff;
+  background-color: #a4a4a4;
+}
+
+.btn-outline-danger {
+  color: #b85c5c;
+  background-color: transparent;
+  border-color: #b85c5c;
+}
+
+.btn-outline-danger:hover {
+  color: #fff;
+  background-color: #b85c5c;
+}
+
+.pull-xs-right {
+  float: right !important;
+}
